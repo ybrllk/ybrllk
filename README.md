@@ -1,3 +1,5 @@
+![Barry Terminal](./assets/terminal.svg)
+
 ### Hi, I'm Barry 👋
 
 Software Engineering undergraduate at **UTAR (Sungai Long)** based in **Kuala Lumpur**, building TypeScript web apps, Python AI agents, cross-platform desktop tools, and backend systems.
@@ -26,3 +28,11 @@ Software Engineering undergraduate at **UTAR (Sungai Long)** based in **Kuala Lu
 - **AI & Scripting:** Python, LangGraph, Groq (Llama 3.3), Prompt Engineering
 - **Backend & Data:** PHP, Laravel, Cloudflare Workers, PostgreSQL, MySQL / MariaDB
 - **Systems & Foundations:** C++20, OpenGL, Java (OOP)
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ybrllk/ybrllk/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ybrllk/ybrllk/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/ybrllk/ybrllk/output/github-contribution-grid-snake.svg" />
+</picture>
